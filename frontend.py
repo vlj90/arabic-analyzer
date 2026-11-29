@@ -1,7 +1,8 @@
-import streamlit as st  # مكتبة بناء الواجهة
-import requests  # مكتبة إرسال الطلبات للـ API
-import pandas as pd  # مكتبة لتنظيم البيانات وعرضها في جداول
 import json  # مكتبة لتحويل التقرير إلى صيغة JSON
+
+import pandas as pd  # مكتبة لتنظيم البيانات وعرضها في جداول
+import requests  # مكتبة إرسال الطلبات للـ API
+import streamlit as st  # مكتبة بناء الواجهة
 
 # إعدادات الصفحة
 st.set_page_config(page_title="Arabic Text Analyzer", page_icon="📊", layout="wide")
